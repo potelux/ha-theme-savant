@@ -1,10 +1,17 @@
 ###############################################################
 ##  SAVANT – Home Assistant Theme
-##  Mirrors the Savant luxury home-automation UI:
-##    · Near-black layered surfaces
-##    · Warm champagne / gold accent
-##    · Refined, feather-light typography
-##    · Soft glows, generous radius, no harsh edges
+##  Pairs with the Savant Dashboard Strategy.
+##  https://github.com/YOUR_USERNAME/savant-ha-theme
+##
+##  Install:
+##    1. Copy to  config/themes/savant.yaml
+##    2. configuration.yaml → frontend:
+##         themes: !include_dir_merge_named themes
+##    3. Restart HA → Profile → Theme → "Savant"
+##
+##  Optional font (mirrors the Savant app):
+##    Lovelace resource → CSS stylesheet →
+##    https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;300;400;500&display=swap
 ###############################################################
 
 Savant:
@@ -62,7 +69,21 @@ Savant:
   ha-card-box-shadow:                 "0 4px 32px rgba(0,0,0,0.55), 0 1px 4px rgba(0,0,0,0.4)"
   border-radius:                      "16px"
 
-  # ── Sliders ─────────────────────────────────────────────────
+  # ── Grid card ───────────────────────────────────────────────
+  # Tighter gap between tiles inside grid cards — matches Savant's dense layout
+  grid-card-gap:                      "10px"
+
+  # ── Tile card ───────────────────────────────────────────────
+  # Tile cards are the primary entity card in area views
+  tile-color:                         "#22222A"
+  ha-tile-icon-color:                 "#C9A96E"
+  # Active tile uses the gold accent so lit rooms are immediately obvious
+  state-active-color:                 "#C9A96E"
+  state-inactive-color:               "#3E3E48"
+  state-on-color:                     "#C9A96E"
+  state-off-color:                    "#3E3E48"
+
+  # ── Sliders (brightness, volume, cover position) ────────────
   paper-slider-active-color:          "#C9A96E"
   paper-slider-knob-color:            "#F0EDE8"
   paper-slider-knob-start-color:      "#F0EDE8"
@@ -95,12 +116,6 @@ Savant:
   ha-chip-text-color:                 "#C9A96E"
   ha-chip-icon-color:                 "#C9A96E"
 
-  # ── State Colors ────────────────────────────────────────────
-  state-active-color:                 "#C9A96E"
-  state-inactive-color:               "#3E3E48"
-  state-on-color:                     "#C9A96E"
-  state-off-color:                    "#3E3E48"
-
   # ── Domain-specific state colours ───────────────────────────
   state-light-on-color:               "#C9A96E"
   state-light-off-color:              "#3E3E48"
@@ -115,6 +130,11 @@ Savant:
   state-lock-unlocked-color:          "#C96E6E"
   state-binary_sensor-on-color:       "#C9A96E"
   state-binary_sensor-off-color:      "#3E3E48"
+  state-media_player-playing-color:   "#6EB6C9"
+  state-media_player-idle-color:      "#3E3E48"
+  state-media_player-off-color:       "#3E3E48"
+  state-cover-open-color:             "#C9A96E"
+  state-cover-closed-color:           "#3E3E48"
 
   # ── Energy / Graph Colors ───────────────────────────────────
   energy-grid-consumption-color:      "#6EB6C9"
@@ -142,8 +162,6 @@ Savant:
   scrollbar-thumb-color:              "#2C2C34"
   code-editor-background-color:       "#0C0C0F"
   markdown-code-background-color:     "#1D1D22"
-  tile-color:                         "#22222A"
-  ha-tile-icon-color:                 "#C9A96E"
 
   # ── Mini Media Player (HACS card) ───────────────────────────
   mini-media-player-base-color:        "#F0EDE8"
@@ -153,9 +171,6 @@ Savant:
   mini-media-player-bg-opacity:        "1"
 
   # ── Fonts ───────────────────────────────────────────────────
-  # Add this Lovelace resource to load DM Sans (mirrors Savant's UI font):
-  #   URL:  https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;300;400;500&display=swap
-  #   Type: CSS stylesheet
   paper-font-body1_-_font-family:       "'DM Sans', sans-serif"
   paper-font-common-base_-_font-family: "'DM Sans', sans-serif"
   paper-font-headline_-_font-family:    "'DM Sans', sans-serif"
@@ -207,6 +222,9 @@ Savant Dark:
   ha-card-border-color:               "rgba(255,255,255,0.05)"
   ha-card-box-shadow:                 "0 4px 32px rgba(0,0,0,0.55), 0 1px 4px rgba(0,0,0,0.4)"
   border-radius:                      "16px"
+  grid-card-gap:                      "10px"
+  tile-color:                         "#22222A"
+  ha-tile-icon-color:                 "#C9A96E"
   paper-slider-active-color:          "#C9A96E"
   paper-slider-knob-color:            "#F0EDE8"
   paper-slider-pin-color:             "#C9A96E"
@@ -219,14 +237,18 @@ Savant Dark:
   state-inactive-color:               "#3E3E48"
   state-on-color:                     "#C9A96E"
   state-off-color:                    "#3E3E48"
+  state-light-on-color:               "#C9A96E"
+  state-media_player-playing-color:   "#6EB6C9"
+  state-lock-locked-color:            "#7EC8A0"
+  state-lock-unlocked-color:          "#C96E6E"
+  ha-chip-background-color:           "#22222A"
+  ha-chip-text-color:                 "#C9A96E"
+  ha-chip-icon-color:                 "#C9A96E"
   warning-color:                      "#C9A96E"
   error-color:                        "#C96E6E"
   success-color:                      "#7EC8A0"
   info-color:                         "#6EB6C9"
   scrollbar-thumb-color:              "#2C2C34"
-  ha-chip-background-color:           "#22222A"
-  ha-chip-text-color:                 "#C9A96E"
-  ha-chip-icon-color:                 "#C9A96E"
   rgb-primary-color:                  "201, 169, 110"
   rgb-accent-color:                   "201, 169, 110"
   rgb-primary-background-color:       "12, 12, 15"
