@@ -1,0 +1,238 @@
+###############################################################
+##  SAVANT – Home Assistant Theme
+##  Mirrors the Savant luxury home-automation UI:
+##    · Near-black layered surfaces
+##    · Warm champagne / gold accent
+##    · Refined, feather-light typography
+##    · Soft glows, generous radius, no harsh edges
+###############################################################
+
+Savant:
+
+  # ── Surfaces ────────────────────────────────────────────────
+  primary-background-color:            "#0C0C0F"
+  secondary-background-color:         "#131316"
+  card-background-color:              "#18181C"
+  ha-card-background:                 "#18181C"
+  paper-card-background-color:        "#18181C"
+  table-row-background-color:         "#18181C"
+  table-row-alternative-background-color: "#1D1D22"
+  mdc-theme-surface:                  "#18181C"
+  mdc-theme-background:               "#0C0C0F"
+
+  # ── Sidebar ─────────────────────────────────────────────────
+  sidebar-background-color:           "#101013"
+  sidebar-text-color:                 "#8A8A94"
+  sidebar-icon-color:                 "#5C5C68"
+  sidebar-selected-text-color:        "#F0EDE8"
+  sidebar-selected-icon-color:        "#C9A96E"
+  sidebar-selected-background-color:  "rgba(201,169,110,0.08)"
+
+  # ── App Header ──────────────────────────────────────────────
+  app-header-background-color:        "#0C0C0F"
+  app-header-text-color:              "#F0EDE8"
+  app-header-edit-text-color:         "#C9A96E"
+  app-header-selection-bar-color:     "#C9A96E"
+
+  # ── Primary / Accent ────────────────────────────────────────
+  primary-color:                      "#C9A96E"
+  accent-color:                       "#C9A96E"
+  mdc-theme-primary:                  "#C9A96E"
+  mdc-theme-secondary:                "#A07C46"
+
+  # ── Text ────────────────────────────────────────────────────
+  primary-text-color:                 "#F0EDE8"
+  secondary-text-color:               "#8A8A94"
+  text-primary-color:                 "#F0EDE8"
+  disabled-text-color:                "#3E3E48"
+  text-light-primary-color:           "#F0EDE8"
+  label-badge-background-color:       "#18181C"
+  label-badge-text-color:             "#F0EDE8"
+
+  # ── Dividers & Borders ──────────────────────────────────────
+  divider-color:                      "rgba(255,255,255,0.06)"
+  light-theme-disabled-color:         "#3E3E48"
+  paper-item-icon-color:              "#8A8A94"
+  paper-item-icon-active-color:       "#C9A96E"
+
+  # ── Cards – Shape & Shadow ──────────────────────────────────
+  ha-card-border-radius:              "16px"
+  ha-card-border-width:               "1px"
+  ha-card-border-color:               "rgba(255,255,255,0.05)"
+  ha-card-box-shadow:                 "0 4px 32px rgba(0,0,0,0.55), 0 1px 4px rgba(0,0,0,0.4)"
+  border-radius:                      "16px"
+
+  # ── Sliders ─────────────────────────────────────────────────
+  paper-slider-active-color:          "#C9A96E"
+  paper-slider-knob-color:            "#F0EDE8"
+  paper-slider-knob-start-color:      "#F0EDE8"
+  paper-slider-pin-color:             "#C9A96E"
+  paper-slider-container-color:       "#2C2C34"
+
+  # ── Toggles / Switches ──────────────────────────────────────
+  switch-checked-button-color:        "#F0EDE8"
+  switch-checked-track-color:         "#C9A96E"
+  switch-unchecked-button-color:      "#5C5C68"
+  switch-unchecked-track-color:       "#2C2C34"
+
+  # ── Input / Form ────────────────────────────────────────────
+  input-fill-color:                   "#1D1D22"
+  input-dropdown-icon-color:          "#8A8A94"
+  input-ink-color:                    "#F0EDE8"
+  input-label-ink-color:              "#8A8A94"
+  input-idle-line-color:              "#3E3E48"
+  input-hover-line-color:             "#C9A96E"
+  input-focused-line-color:           "#C9A96E"
+  input-focused-label-color:          "#C9A96E"
+  mdc-text-field-ink-color:           "#F0EDE8"
+  mdc-text-field-label-ink-color:     "#8A8A94"
+  mdc-text-field-idle-line-color:     "#3E3E48"
+  mdc-text-field-hover-line-color:    "#C9A96E"
+  mdc-text-field-focused-line-color:  "#C9A96E"
+
+  # ── Chips / Badges ──────────────────────────────────────────
+  ha-chip-background-color:           "#22222A"
+  ha-chip-text-color:                 "#C9A96E"
+  ha-chip-icon-color:                 "#C9A96E"
+
+  # ── State Colors ────────────────────────────────────────────
+  state-active-color:                 "#C9A96E"
+  state-inactive-color:               "#3E3E48"
+  state-on-color:                     "#C9A96E"
+  state-off-color:                    "#3E3E48"
+
+  # ── Domain-specific state colours ───────────────────────────
+  state-light-on-color:               "#C9A96E"
+  state-light-off-color:              "#3E3E48"
+  state-climate-auto-color:           "#7EC8A0"
+  state-climate-cool-color:           "#6EB6C9"
+  state-climate-heat-color:           "#C9A96E"
+  state-climate-off-color:            "#3E3E48"
+  state-alarm_control_panel-armed_away-color:  "#C96E6E"
+  state-alarm_control_panel-armed_home-color:  "#C9A96E"
+  state-alarm_control_panel-disarmed-color:    "#7EC8A0"
+  state-lock-locked-color:            "#7EC8A0"
+  state-lock-unlocked-color:          "#C96E6E"
+  state-binary_sensor-on-color:       "#C9A96E"
+  state-binary_sensor-off-color:      "#3E3E48"
+
+  # ── Energy / Graph Colors ───────────────────────────────────
+  energy-grid-consumption-color:      "#6EB6C9"
+  energy-grid-return-color:           "#7EC8A0"
+  energy-solar-color:                 "#C9A96E"
+  energy-non-fossil-color:            "#7EC8A0"
+  energy-battery-in-color:            "#A07C46"
+  energy-battery-out-color:           "#C9A96E"
+  energy-home-color:                  "#F0EDE8"
+
+  # ── History / Logbook ───────────────────────────────────────
+  history-unavailable-color:          "rgba(255,255,255,0.08)"
+  rgb-primary-color:                  "201, 169, 110"
+  rgb-accent-color:                   "201, 169, 110"
+  rgb-primary-background-color:       "12, 12, 15"
+  rgb-card-background-color:          "24, 24, 28"
+
+  # ── Alerts ──────────────────────────────────────────────────
+  warning-color:                      "#C9A96E"
+  error-color:                        "#C96E6E"
+  success-color:                      "#7EC8A0"
+  info-color:                         "#6EB6C9"
+
+  # ── Misc ────────────────────────────────────────────────────
+  scrollbar-thumb-color:              "#2C2C34"
+  code-editor-background-color:       "#0C0C0F"
+  markdown-code-background-color:     "#1D1D22"
+  tile-color:                         "#22222A"
+  ha-tile-icon-color:                 "#C9A96E"
+
+  # ── Mini Media Player (HACS card) ───────────────────────────
+  mini-media-player-base-color:        "#F0EDE8"
+  mini-media-player-accent-color:      "#C9A96E"
+  mini-media-player-icon-color:        "#8A8A94"
+  mini-media-player-info-opacity:      "1"
+  mini-media-player-bg-opacity:        "1"
+
+  # ── Fonts ───────────────────────────────────────────────────
+  # Add this Lovelace resource to load DM Sans (mirrors Savant's UI font):
+  #   URL:  https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;300;400;500&display=swap
+  #   Type: CSS stylesheet
+  paper-font-body1_-_font-family:       "'DM Sans', sans-serif"
+  paper-font-common-base_-_font-family: "'DM Sans', sans-serif"
+  paper-font-headline_-_font-family:    "'DM Sans', sans-serif"
+  paper-font-title_-_font-family:       "'DM Sans', sans-serif"
+  mdc-typography-font-family:           "'DM Sans', sans-serif"
+  mdc-typography-body1-font-weight:     "300"
+  mdc-typography-headline6-font-weight: "300"
+  ha-font-family:                       "'DM Sans', sans-serif"
+
+
+###############################################################
+##  SAVANT DARK  (explicit alias)
+###############################################################
+
+Savant Dark:
+
+  primary-background-color:            "#0C0C0F"
+  secondary-background-color:         "#131316"
+  card-background-color:              "#18181C"
+  ha-card-background:                 "#18181C"
+  paper-card-background-color:        "#18181C"
+  table-row-background-color:         "#18181C"
+  table-row-alternative-background-color: "#1D1D22"
+  mdc-theme-surface:                  "#18181C"
+  mdc-theme-background:               "#0C0C0F"
+  sidebar-background-color:           "#101013"
+  sidebar-text-color:                 "#8A8A94"
+  sidebar-icon-color:                 "#5C5C68"
+  sidebar-selected-text-color:        "#F0EDE8"
+  sidebar-selected-icon-color:        "#C9A96E"
+  sidebar-selected-background-color:  "rgba(201,169,110,0.08)"
+  app-header-background-color:        "#0C0C0F"
+  app-header-text-color:              "#F0EDE8"
+  app-header-edit-text-color:         "#C9A96E"
+  app-header-selection-bar-color:     "#C9A96E"
+  primary-color:                      "#C9A96E"
+  accent-color:                       "#C9A96E"
+  mdc-theme-primary:                  "#C9A96E"
+  mdc-theme-secondary:                "#A07C46"
+  primary-text-color:                 "#F0EDE8"
+  secondary-text-color:               "#8A8A94"
+  text-primary-color:                 "#F0EDE8"
+  disabled-text-color:                "#3E3E48"
+  divider-color:                      "rgba(255,255,255,0.06)"
+  paper-item-icon-color:              "#8A8A94"
+  paper-item-icon-active-color:       "#C9A96E"
+  ha-card-border-radius:              "16px"
+  ha-card-border-width:               "1px"
+  ha-card-border-color:               "rgba(255,255,255,0.05)"
+  ha-card-box-shadow:                 "0 4px 32px rgba(0,0,0,0.55), 0 1px 4px rgba(0,0,0,0.4)"
+  border-radius:                      "16px"
+  paper-slider-active-color:          "#C9A96E"
+  paper-slider-knob-color:            "#F0EDE8"
+  paper-slider-pin-color:             "#C9A96E"
+  paper-slider-container-color:       "#2C2C34"
+  switch-checked-button-color:        "#F0EDE8"
+  switch-checked-track-color:         "#C9A96E"
+  switch-unchecked-button-color:      "#5C5C68"
+  switch-unchecked-track-color:       "#2C2C34"
+  state-active-color:                 "#C9A96E"
+  state-inactive-color:               "#3E3E48"
+  state-on-color:                     "#C9A96E"
+  state-off-color:                    "#3E3E48"
+  warning-color:                      "#C9A96E"
+  error-color:                        "#C96E6E"
+  success-color:                      "#7EC8A0"
+  info-color:                         "#6EB6C9"
+  scrollbar-thumb-color:              "#2C2C34"
+  ha-chip-background-color:           "#22222A"
+  ha-chip-text-color:                 "#C9A96E"
+  ha-chip-icon-color:                 "#C9A96E"
+  rgb-primary-color:                  "201, 169, 110"
+  rgb-accent-color:                   "201, 169, 110"
+  rgb-primary-background-color:       "12, 12, 15"
+  rgb-card-background-color:          "24, 24, 28"
+  paper-font-body1_-_font-family:       "'DM Sans', sans-serif"
+  paper-font-common-base_-_font-family: "'DM Sans', sans-serif"
+  paper-font-headline_-_font-family:    "'DM Sans', sans-serif"
+  mdc-typography-font-family:           "'DM Sans', sans-serif"
+  ha-font-family:                       "'DM Sans', sans-serif"
